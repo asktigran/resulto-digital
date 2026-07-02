@@ -25,14 +25,16 @@ Landing page για το B2B Marketing Agency **leadjet**, εξειδικευμ�
 ## Τοπική προεπισκόπηση
 
 ```bash
-# Με Python
-python3 -m http.server 8080
+# Με το script (θύρα 5500)
+./start.sh
 
-# Ή με npx
-npx serve .
+# Ή χειροκίνητα
+python3 -m http.server 5500
 ```
 
-Άνοιξε `http://localhost:8080` στον browser.
+Άνοιξε **http://localhost:5500** στον browser.
+
+> Η θύρα 5500 χρησιμοποιείται ώστε να μην συγκρούεται με άλλα projects (π.χ. adbaker στο 8080).
 
 ## Επόμενα βήματα
 
